@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
+  <channel site="mon-programme-tv.be" site_id="74/programme-television-13eme-rue" lang="fr" xmltv_id="13emeRue.fr@SD">13EME RUE</channel>
   <channel site="webtv.delta.nl" site_id="10044" lang="nl" xmltv_id="A1TV.nl@SD">A1 TV</channel>
   <channel site="pickx.be" site_id="UID50147" lang="fr" xmltv_id="ACTV.be@SD">Antenne C</channel>
   <channel site="tvgids.nl" site_id="at5" lang="nl" xmltv_id="AT5.nl@SD">AT5</channel>
