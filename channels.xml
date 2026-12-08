@@ -62,6 +62,7 @@
   <channel site="webtv.delta.nl" site_id="3193" lang="nl" xmltv_id="OmroepVenlo.nl@SD">Omroep Venlo TV</channel>
   <channel site="tvgids.nl" site_id="zeeland" lang="nl" xmltv_id="OmroepZeeland.nl@SD">Omroep Zeeland</channel>
   <channel site="tvgids.nl" site_id="omropfryslan" lang="nl" xmltv_id="OmropFryslan.nl@SD">Omrop Fryslân</channel>
+  <channel site="webtv.delta.nl" site_id="74" lang="nl" xmltv_id="ParamountNetwork.nl@SD">Paramount Network</channel>
   <channel site="pickx.be" site_id="UID2353" lang="nl" xmltv_id="QMusic.be@SD">Q-Music Kijk Live</channel>
   <channel site="pickx.be" site_id="UID29769866" lang="fr" xmltv_id="QU4TRELiegeMedia.be@SD">Quatre</channel>
   <channel site="webtv.delta.nl" site_id="3064" lang="nl" xmltv_id="RN7.nl@SD">RN7 TV</channel>
