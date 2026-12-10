@@ -91,7 +91,6 @@
   <channel site="pickx.be" site_id="UID0120" lang="fr" xmltv_id="TVLux.be@SD">TV Lux</channel>
   <channel site="pickx.be" site_id="UID50140" lang="fr" xmltv_id="TeleMB.be@SD">Télé MB</channel>
   <channel site="pickx.be" site_id="UID0117" lang="fr" xmltv_id="Telesambre.be@SD">Télé Sambre</channel>
-  <channel site="tvgids.nl" site_id="rtbfla2" lang="nl" xmltv_id="Tipik.be@SD">RTBF Tipik</channel>
   <channel site="webtv.delta.nl" site_id="3089" lang="nl" xmltv_id="VechtdalTV.nl@SD">Vechtdal Leeft TV</channel>
   <channel site="pickx.be" site_id="UID0118" lang="fr" xmltv_id="Vedia.be@SD">Vedia</channel>
   <channel site="webtv.delta.nl" site_id="3066" lang="nl" xmltv_id="WOS.nl@SD">WOS</channel>
