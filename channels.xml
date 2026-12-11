@@ -32,7 +32,6 @@
   <channel site="mon-programme-tv.be" site_id="155/programme-television-lci" lang="fr" xmltv_id="LCI.fr@SD">LCI</channel>
   <channel site="webtv.delta.nl" site_id="3188" lang="nl" xmltv_id="LOETV.nl@SD">LOE TV</channel>
   <channel site="webtv.delta.nl" site_id="3192" lang="nl" xmltv_id="LONTV.nl@SD">LON TV</channel>
-  <channel site="tvgids.nl" site_id="rtbfla1" lang="fr" xmltv_id="LaUne.be@SD">RTBF La 1</channel>
   <channel site="webtv.delta.nl" site_id="10057" lang="nl" xmltv_id="LangstraatTV.nl@SD">Langstraat TV</channel>
   <channel site="webtv.delta.nl" site_id="3184" lang="nl" xmltv_id="LansingerlandTV.nl@SD">Lansingerland TV</channel>
   <channel site="webtv.delta.nl" site_id="3178" lang="nl" xmltv_id="ML5TV.nl@SD">ML5 TV</channel>
@@ -66,7 +65,6 @@
   <channel site="pickx.be" site_id="UID2353" lang="nl" xmltv_id="QMusic.be@SD">Q-Music Kijk Live</channel>
   <channel site="pickx.be" site_id="UID29769866" lang="fr" xmltv_id="QU4TRELiegeMedia.be@SD">Quatre</channel>
   <channel site="webtv.delta.nl" site_id="3064" lang="nl" xmltv_id="RN7.nl@SD">RN7 TV</channel>
-  <channel site="mon-programme-tv.be" site_id="19/programme-television-rtl-tvi" lang="fr" xmltv_id="RTLTVI.be@SD">RTL tvi</channel>
   <channel site="webtv.delta.nl" site_id="3190" lang="nl" xmltv_id="RTV1.nl@SD">RTV1</channel>
   <channel site="tvgids.nl" site_id="drenthe" lang="nl" xmltv_id="RTVDrenthe.nl@SD">RTV Drenthe</channel>
   <channel site="webtv.delta.nl" site_id="10012" lang="nl" xmltv_id="RTVHorizon.nl@SD">RTV Horizon</channel>
@@ -94,5 +92,4 @@
   <channel site="webtv.delta.nl" site_id="3089" lang="nl" xmltv_id="VechtdalTV.nl@SD">Vechtdal Leeft TV</channel>
   <channel site="pickx.be" site_id="UID0118" lang="fr" xmltv_id="Vedia.be@SD">Vedia</channel>
   <channel site="webtv.delta.nl" site_id="3066" lang="nl" xmltv_id="WOS.nl@SD">WOS</channel>
-  <channel site="pickx.be" site_id="UID50114" lang="nl" xmltv_id="WTV.be@SD">WTV</channel>
 </channels>
