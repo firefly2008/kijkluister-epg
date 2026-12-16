@@ -30,6 +30,9 @@ def norm(name):
     s = NOISE.sub(' ', s)
     return re.sub(r'[^a-z0-9]', '', s)
 
+# Volwassenenzenders niet overnemen (de gids is voor het hele gezin)
+ADULT = re.compile(r'brazzers|babes|desire|dorcel|hustler|playboy|private|redlight|xxx|climax|bang u|penthouse|vivid|blue hustler|passie', re.I)
+
 def xmltv_time(v):
     m = re.match(r'(\d{14})\s*([+-]\d{4})?', v or '')
     if not m:
@@ -109,8 +112,14 @@ def main(argv):
                     guide.insert(insert_at, c); insert_at += 1
                     ours[target] = c; added_ch += 1
             else:
-                if eid in ours:
+                if eid in ours or any(ADULT.search(d.text or '') for d in c.findall('display-name')):
                     continue
+                # open-epg zet ".nl" achter de naam ("CNN.nl"); Kijkluister koppelt op naam,
+                # dus ook de naam zonder landcode erbij
+                for d in list(c.findall('display-name')):
+                    bare = re.sub(r'\.(nl|be)$', '', (d.text or '').strip())
+                    if bare and bare != d.text and not any(x.text == bare for x in c.findall('display-name')):
+                        e = ET.SubElement(c, 'display-name'); e.text = bare
                 mapping[eid] = eid
                 guide.insert(insert_at, c); insert_at += 1
                 ours[eid] = c; added_ch += 1
