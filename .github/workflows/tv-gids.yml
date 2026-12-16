@@ -1,6 +1,6 @@
 # Dagelijkse tv-gids (XMLTV) voor de gratis zenders in Kijkluister.
 # Haalt met iptv-org/epg de gids op bij tvgids.nl, webtv.delta.nl, vrt.be, vtm.be,
-# mon-programme-tv.be en pickx.be, alleen voor de zenders uit de iptv-org-lijsten voor
+# mon-programme-tv.be en pickx.be, aangevuld met open-epg.com (Nederland), alleen voor de zenders uit de iptv-org-lijsten voor
 # Nederland en België, en zet guide.xml.gz in deze repo.
 # Kijkluister haalt hem op via:
 #   https://raw.githubusercontent.com/firefly2008/kijkluister-epg/main/guide.xml.gz
@@ -15,6 +15,7 @@ on:
     paths:
       - .github/workflows/tv-gids.yml
       - scripts/epg-channels.py
+      - scripts/merge-extra.py
 
 permissions:
   contents: write
@@ -53,6 +54,19 @@ jobs:
           echo "Zenders in gids: $(grep -c '<channel ' /tmp/guide.xml)"
           echo "Programma's:    $(grep -c '<programme ' /tmp/guide.xml)"
           test "$(grep -c '<programme ' /tmp/guide.xml)" -gt 100
+
+      - name: Aanvullen met extra gidsen (open-epg.com)
+        # Mislukt de download, dan blijft de gids van iptv-org/epg gewoon staan
+        run: |
+          extras=""
+          for url in https://www.open-epg.com/files/netherlands.xml.gz; do
+            f="/tmp/extra-$(basename "$url")"
+            if curl -fsSL --retry 3 --max-time 300 "$url" -o "$f"; then extras="$extras $f"; else echo "Niet gelukt: $url"; fi
+          done
+          python3 scripts/merge-extra.py /tmp/guide.xml /tmp/guide-merged.xml 3 $extras -- /tmp/nl.m3u /tmp/be.m3u
+          mv /tmp/guide-merged.xml /tmp/guide.xml
+          echo "Zenders in gids: $(grep -c '<channel ' /tmp/guide.xml)"
+          echo "Programma's:    $(grep -c '<programme ' /tmp/guide.xml)"
 
       - name: Opslaan in de repo
         run: |
