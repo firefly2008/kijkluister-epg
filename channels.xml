@@ -18,7 +18,6 @@
   <channel site="pickx.be" site_id="UID2068" lang="fr" xmltv_id="ComedyCentral.fr@SD">Comedy Central F</channel>
   <channel site="webtv.delta.nl" site_id="10001" lang="nl" xmltv_id="DTVOssBernheze.nl@SD">DTV Oss Bernheze</channel>
   <channel site="webtv.delta.nl" site_id="3067" lang="nl" xmltv_id="DenHaagTV.nl@SD">Den Haag TV</channel>
-  <channel site="mon-programme-tv.be" site_id="64/programme-television-disney-channel" lang="fr" xmltv_id="DisneyChannel.fr@SD">DISNEY CHANNEL</channel>
   <channel site="webtv.delta.nl" site_id="3170" lang="nl" xmltv_id="FeelGoodTV.nl@SD">Feel Good TV</channel>
   <channel site="webtv.delta.nl" site_id="10081" lang="nl" xmltv_id="HTRTV.nl@SD">HTR TV</channel>
   <channel site="webtv.delta.nl" site_id="31" lang="nl" xmltv_id="HorseCountryTV.uk@SD">Horse &amp; Country TV</channel>
@@ -37,7 +36,6 @@
   <channel site="webtv.delta.nl" site_id="3178" lang="nl" xmltv_id="ML5TV.nl@SD">ML5 TV</channel>
   <channel site="vrt.be" site_id="mnm" lang="nl" xmltv_id="MNM.be@SD">MNM</channel>
   <channel site="mon-programme-tv.be" site_id="96/programme-television-mtv" lang="fr" xmltv_id="MTV.fr@SD">MTV</channel>
-  <channel site="webtv.delta.nl" site_id="35" lang="nl" xmltv_id="MTV.nl@SD">MTV</channel>
   <channel site="pickx.be" site_id="UID0121" lang="fr" xmltv_id="Matele.be@SD">MaTélé</channel>
   <channel site="webtv.delta.nl" site_id="3095" lang="nl" xmltv_id="NH.nl@SD">NH</channel>
   <channel site="webtv.delta.nl" site_id="3062" lang="nl" xmltv_id="NOOSTV.nl@SD">NOOS TV</channel>
