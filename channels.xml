@@ -31,6 +31,7 @@
   <channel site="mon-programme-tv.be" site_id="155/programme-television-lci" lang="fr" xmltv_id="LCI.fr@SD">LCI</channel>
   <channel site="webtv.delta.nl" site_id="3188" lang="nl" xmltv_id="LOETV.nl@SD">LOE TV</channel>
   <channel site="webtv.delta.nl" site_id="3192" lang="nl" xmltv_id="LONTV.nl@SD">LON TV</channel>
+  <channel site="tvgids.nl" site_id="rtbfla1" lang="fr" xmltv_id="LaUne.be@SD">RTBF La 1</channel>
   <channel site="webtv.delta.nl" site_id="10057" lang="nl" xmltv_id="LangstraatTV.nl@SD">Langstraat TV</channel>
   <channel site="webtv.delta.nl" site_id="3184" lang="nl" xmltv_id="LansingerlandTV.nl@SD">Lansingerland TV</channel>
   <channel site="webtv.delta.nl" site_id="3178" lang="nl" xmltv_id="ML5TV.nl@SD">ML5 TV</channel>
@@ -87,6 +88,7 @@
   <channel site="pickx.be" site_id="UID0120" lang="fr" xmltv_id="TVLux.be@SD">TV Lux</channel>
   <channel site="pickx.be" site_id="UID50140" lang="fr" xmltv_id="TeleMB.be@SD">Télé MB</channel>
   <channel site="pickx.be" site_id="UID0117" lang="fr" xmltv_id="Telesambre.be@SD">Télé Sambre</channel>
+  <channel site="tvgids.nl" site_id="rtbfla2" lang="nl" xmltv_id="Tipik.be@SD">RTBF Tipik</channel>
   <channel site="webtv.delta.nl" site_id="3089" lang="nl" xmltv_id="VechtdalTV.nl@SD">Vechtdal Leeft TV</channel>
   <channel site="pickx.be" site_id="UID0118" lang="fr" xmltv_id="Vedia.be@SD">Vedia</channel>
   <channel site="webtv.delta.nl" site_id="3066" lang="nl" xmltv_id="WOS.nl@SD">WOS</channel>
