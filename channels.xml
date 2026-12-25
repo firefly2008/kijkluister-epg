@@ -10,14 +10,17 @@
   <channel site="webtv.delta.nl" site_id="3155" lang="nl" xmltv_id="BR6TV.nl@SD">BR6 TV</channel>
   <channel site="tvgids.nl" site_id="bvn" lang="nl" xmltv_id="BVN.nl@SD">BVN</channel>
   <channel site="pickx.be" site_id="UID50075" lang="fr" xmltv_id="BX1.be@SD">bx1</channel>
+  <channel site="pickx.be" site_id="UID50052" lang="nl" xmltv_id="BabyTV.uk@Netherlands">Baby TV N</channel>
   <channel site="pickx.be" site_id="UID0194" lang="fr" xmltv_id="BelRTL.be@SD">bel RTL HD</channel>
   <channel site="pickx.be" site_id="UID50145" lang="fr" xmltv_id="Bouke.be@SD">Bouké</channel>
   <channel site="pickx.be" site_id="UID50130" lang="nl" xmltv_id="Bruzz.be@SD">BRUZZ</channel>
   <channel site="pickx.be" site_id="UID50035" lang="fr" xmltv_id="CanalZ.be@SD">Canal Z</channel>
   <channel site="pickx.be" site_id="UID50146" lang="fr" xmltv_id="CanalZoom.be@SD">Canal Zoom</channel>
+  <channel site="mon-programme-tv.be" site_id="93/programme-television-cartoon-network" lang="fr" xmltv_id="CartoonNetworkCEE.uk@France">CARTOON NETWORK</channel>
   <channel site="pickx.be" site_id="UID2068" lang="fr" xmltv_id="ComedyCentral.fr@SD">Comedy Central F</channel>
   <channel site="webtv.delta.nl" site_id="10001" lang="nl" xmltv_id="DTVOssBernheze.nl@SD">DTV Oss Bernheze</channel>
   <channel site="webtv.delta.nl" site_id="3067" lang="nl" xmltv_id="DenHaagTV.nl@SD">Den Haag TV</channel>
+  <channel site="mon-programme-tv.be" site_id="64/programme-television-disney-channel" lang="fr" xmltv_id="DisneyChannel.fr@SD">DISNEY CHANNEL</channel>
   <channel site="webtv.delta.nl" site_id="3170" lang="nl" xmltv_id="FeelGoodTV.nl@SD">Feel Good TV</channel>
   <channel site="webtv.delta.nl" site_id="10081" lang="nl" xmltv_id="HTRTV.nl@SD">HTR TV</channel>
   <channel site="webtv.delta.nl" site_id="31" lang="nl" xmltv_id="HorseCountryTV.uk@SD">Horse &amp; Country TV</channel>
