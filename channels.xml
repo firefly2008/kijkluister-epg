@@ -10,16 +10,13 @@
   <channel site="webtv.delta.nl" site_id="3155" lang="nl" xmltv_id="BR6TV.nl@SD">BR6 TV</channel>
   <channel site="tvgids.nl" site_id="bvn" lang="nl" xmltv_id="BVN.nl@SD">BVN</channel>
   <channel site="pickx.be" site_id="UID50075" lang="fr" xmltv_id="BX1.be@SD">bx1</channel>
-  <channel site="pickx.be" site_id="UID50052" lang="nl" xmltv_id="BabyTV.uk@Netherlands">Baby TV N</channel>
   <channel site="pickx.be" site_id="UID0194" lang="fr" xmltv_id="BelRTL.be@SD">bel RTL HD</channel>
   <channel site="pickx.be" site_id="UID50145" lang="fr" xmltv_id="Bouke.be@SD">Bouké</channel>
   <channel site="pickx.be" site_id="UID50130" lang="nl" xmltv_id="Bruzz.be@SD">BRUZZ</channel>
   <channel site="pickx.be" site_id="UID50035" lang="fr" xmltv_id="CanalZ.be@SD">Canal Z</channel>
   <channel site="pickx.be" site_id="UID50146" lang="fr" xmltv_id="CanalZoom.be@SD">Canal Zoom</channel>
-  <channel site="mon-programme-tv.be" site_id="93/programme-television-cartoon-network" lang="fr" xmltv_id="CartoonNetworkCEE.uk@France">CARTOON NETWORK</channel>
   <channel site="pickx.be" site_id="UID2068" lang="fr" xmltv_id="ComedyCentral.fr@SD">Comedy Central F</channel>
   <channel site="webtv.delta.nl" site_id="3067" lang="nl" xmltv_id="DenHaagTV.nl@SD">Den Haag TV</channel>
-  <channel site="mon-programme-tv.be" site_id="64/programme-television-disney-channel" lang="fr" xmltv_id="DisneyChannel.fr@SD">DISNEY CHANNEL</channel>
   <channel site="webtv.delta.nl" site_id="3170" lang="nl" xmltv_id="FeelGoodTV.nl@SD">Feel Good TV</channel>
   <channel site="webtv.delta.nl" site_id="10081" lang="nl" xmltv_id="HTRTV.nl@SD">HTR TV</channel>
   <channel site="webtv.delta.nl" site_id="31" lang="nl" xmltv_id="HorseCountryTV.uk@SD">Horse &amp; Country TV</channel>
@@ -47,7 +44,6 @@
   <channel site="tvgids.nl" site_id="npo3" lang="nl" xmltv_id="NPO3.nl@HD">NPO 3</channel>
   <channel site="pickx.be" site_id="UID2061" lang="nl" xmltv_id="NationalGeographic.nl@HD">NGC HD N</channel>
   <channel site="pickx.be" site_id="UID0135" lang="nl" xmltv_id="Nickelodeon.nl@HD">nick N HD</channel>
-  <channel site="tvgids.nl" site_id="nickelodeon" lang="nl" xmltv_id="Nickelodeon.nl@SD">Nickelodeon</channel>
   <channel site="pickx.be" site_id="UID50136" lang="fr" xmltv_id="Notele.be@SD">No Télé</channel>
   <channel site="webtv.delta.nl" site_id="10027" lang="nl" xmltv_id="OOGTV.nl@SD">OOG TV</channel>
   <channel site="webtv.delta.nl" site_id="3187" lang="nl" xmltv_id="OPENRotterdamTV.nl@SD">OPEN Rotterdam TV</channel>
@@ -94,10 +90,4 @@
   <channel site="webtv.delta.nl" site_id="3089" lang="nl" xmltv_id="VechtdalTV.nl@SD">Vechtdal Leeft TV</channel>
   <channel site="pickx.be" site_id="UID0118" lang="fr" xmltv_id="Vedia.be@SD">Vedia</channel>
   <channel site="webtv.delta.nl" site_id="3066" lang="nl" xmltv_id="WOS.nl@SD">WOS</channel>
-  <channel site="tvgids.nl" site_id="ziggosport" lang="nl" xmltv_id="ZiggoSport.nl@SD">Ziggo Sport</channel>
-  <channel site="tvgids.nl" site_id="ziggosport2" lang="nl" xmltv_id="ZiggoSport2.nl@HD">Ziggo Sport 2</channel>
-  <channel site="tvgids.nl" site_id="ziggosport3" lang="nl" xmltv_id="ZiggoSport3.nl@HD">Ziggo Sport 3</channel>
-  <channel site="tvgids.nl" site_id="ziggosport4" lang="nl" xmltv_id="ZiggoSport4.nl@HD">Ziggo Sport 4</channel>
-  <channel site="tvgids.nl" site_id="ziggosport5" lang="nl" xmltv_id="ZiggoSport5.nl@HD">Ziggo Sport 5</channel>
-  <channel site="tvgids.nl" site_id="ziggosport6" lang="nl" xmltv_id="ZiggoSport6.nl@HD">Ziggo Sport 6</channel>
 </channels>
