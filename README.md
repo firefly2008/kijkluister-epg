@@ -14,3 +14,12 @@ Dagelijkse tv-gids (XMLTV) voor de gratis Nederlandse en Belgische zenders in
 - `channels.xml` laat zien welke zender uit welke bron komt.
 
 De gidsgegevens zijn van de genoemde websites en alleen bedoeld voor eigen gebruik.
+
+## Gidsen per land
+
+De workflow "Tv-gids per land" maakt elke nacht een gids voor Europese landen waarvoor geen kant-en-klare
+gids bestaat: Estland, IJsland, Kosovo, Moldavië, Montenegro, Noord-Macedonië, Rusland, Slovenië en
+Wit-Rusland. Ze staan op de branch `landen`, bijvoorbeeld:
+https://raw.githubusercontent.com/firefly2008/kijkluister-epg/landen/ee.xml.gz
+
+Bron: [iptv-org/epg](https://github.com/iptv-org/epg). Lukt een land een nacht niet, dan blijft de vorige gids staan.
