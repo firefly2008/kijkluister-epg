@@ -1,0 +1,87 @@
+# Dagelijkse tv-gids per land, voor Europese landen zonder kant-en-klare gids.
+# Komt op de branch "landen" te staan (elke keer één verse commit, dus geen geschiedenis).
+# Kijkluister haalt een land op via:
+#   https://raw.githubusercontent.com/firefly2008/kijkluister-epg/landen/<land>.xml.gz
+name: Tv-gids per land
+
+on:
+  schedule:
+    - cron: '47 2 * * *'      # elke nacht (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main, 'claude/**']
+    paths:
+      - .github/workflows/landen.yml
+      - scripts/landen.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: landen
+  cancel-in-progress: false
+
+jobs:
+  land:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false        # lukt een land niet, dan gaan de andere gewoon door
+      matrix:
+        land: [ee, is, si, mk, me, xk, md, by, ru]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: iptv-org/epg ophalen
+        run: |
+          git clone --depth 1 https://github.com/iptv-org/epg.git /tmp/epg
+          cd /tmp/epg && npm install --no-audit --no-fund
+      - name: Gids ophalen (2 dagen)
+        env:
+          LAND: ${{ matrix.land }}
+          NODE_OPTIONS: --max-old-space-size=6000
+        run: |
+          python3 scripts/landen.py /tmp/epg "$LAND" "/tmp/epg/$LAND.channels.xml"
+          cd /tmp/epg
+          npm run grab --- --channels="$LAND.channels.xml" --output="/tmp/$LAND.xml" --days=2 --maxConnections=4 --timeout=30000 > /tmp/grab.log 2>&1 || true
+          tail -5 /tmp/grab.log
+          n=$(grep -o '<programme ' "/tmp/$LAND.xml" | wc -l)
+          echo "::notice::$LAND: $(grep -o '<channel ' "/tmp/$LAND.xml" | wc -l) zenders, $n programma's"
+          test "$n" -gt 20
+          gzip -9 "/tmp/$LAND.xml"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gids-${{ matrix.land }}
+          path: /tmp/${{ matrix.land }}.xml.gz
+          retention-days: 2
+
+  opslaan:
+    needs: land
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/nieuw
+          pattern: gids-*
+          merge-multiple: true
+      - name: Op de branch landen zetten
+        run: |
+          mkdir -p /tmp/uit /tmp/nieuw
+          # Een land dat vannacht niet lukte houdt de vorige gids
+          if git fetch -q --depth 1 origin landen; then git archive FETCH_HEAD | tar -x -C /tmp/uit; fi
+          cp /tmp/nieuw/*.xml.gz /tmp/uit/ || { echo "Geen enkel land gelukt"; exit 1; }
+          git checkout -q --orphan nieuw
+          git rm -rfq .
+          cp /tmp/uit/*.xml.gz .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ./*.xml.gz
+          git commit -q -m "Tv-gidsen per land $(date -u +%Y-%m-%d)"
+          git push -q --force origin HEAD:landen
+          ls -l ./*.xml.gz
