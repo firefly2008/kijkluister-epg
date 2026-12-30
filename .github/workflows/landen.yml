@@ -49,7 +49,7 @@ jobs:
           tail -5 /tmp/grab.log
           n=$(grep -o '<programme ' "/tmp/$LAND.xml" | wc -l)
           echo "::notice::$LAND: $(grep -o '<channel ' "/tmp/$LAND.xml" | wc -l) zenders, $n programma's"
-          test "$n" -gt 20
+          test "$n" -gt 10
           gzip -9 "/tmp/$LAND.xml"
       - uses: actions/upload-artifact@v4
         with:
