@@ -43,7 +43,6 @@
   <channel site="tvgids.nl" site_id="npo2" lang="nl" xmltv_id="NPO2.nl@HD">NPO 2</channel>
   <channel site="tvgids.nl" site_id="npo3" lang="nl" xmltv_id="NPO3.nl@HD">NPO 3</channel>
   <channel site="pickx.be" site_id="UID2061" lang="nl" xmltv_id="NationalGeographic.nl@HD">NGC HD N</channel>
-  <channel site="pickx.be" site_id="UID0135" lang="nl" xmltv_id="Nickelodeon.nl@HD">nick N HD</channel>
   <channel site="pickx.be" site_id="UID50136" lang="fr" xmltv_id="Notele.be@SD">No Télé</channel>
   <channel site="webtv.delta.nl" site_id="10027" lang="nl" xmltv_id="OOGTV.nl@SD">OOG TV</channel>
   <channel site="webtv.delta.nl" site_id="3187" lang="nl" xmltv_id="OPENRotterdamTV.nl@SD">OPEN Rotterdam TV</channel>
